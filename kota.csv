@@ -1,0 +1,105 @@
+Provinsi,Kota/Kabupaten,Jenis,Latitude,Longitude
+Aceh,Banda Aceh,Kota,5.5483,95.3238
+Aceh,Langsa,Kota,4.4683,97.9683
+Aceh,Lhokseumawe,Kota,5.1801,97.1507
+Aceh,Sabang,Kota,5.8946,95.3197
+Aceh,Subulussalam,Kota,2.6836,97.9506
+Sumatera Utara,Medan,Kota,3.5952,98.6722
+Sumatera Utara,Binjai,Kota,3.6001,98.4854
+Sumatera Utara,Gunungsitoli,Kota,1.2868,97.6140
+Sumatera Utara,Padangsidimpuan,Kota,1.3780,99.2682
+Sumatera Utara,Pematangsiantar,Kota,2.9593,99.0687
+Sumatera Utara,Sibolga,Kota,1.7429,98.7794
+Sumatera Utara,Tanjungbalai,Kota,2.9667,99.8000
+Sumatera Utara,Tebing Tinggi,Kota,3.3281,99.1628
+Sumatera Barat,Padang,Kota,-0.9471,100.4172
+Sumatera Barat,Bukittinggi,Kota,-0.3055,100.3693
+Sumatera Barat,Padangpanjang,Kota,-0.4614,100.4044
+Sumatera Barat,Pariaman,Kota,-0.6189,100.1199
+Sumatera Barat,Payakumbuh,Kota,-0.2297,100.6333
+Sumatera Barat,Sawahlunto,Kota,-0.6819,100.7808
+Sumatera Barat,Solok,Kota,-0.7896,100.6559
+Riau,Pekanbaru,Kota,0.5071,101.4478
+Riau,Dumai,Kota,1.6739,101.4387
+Jambi,Jambi,Kota,-1.6101,103.6131
+Jambi,Sungai Penuh,Kota,-2.0631,101.3931
+Sumatera Selatan,Palembang,Kota,-2.9761,104.7754
+Sumatera Selatan,Lubuklinggau,Kota,-3.2945,102.8614
+Sumatera Selatan,Pagar Alam,Kota,-4.0254,103.2632
+Sumatera Selatan,Prabumulih,Kota,-3.4382,104.2376
+Bengkulu,Bengkulu,Kota,-3.8004,102.2655
+Lampung,Bandar Lampung,Kota,-5.4292,105.2625
+Lampung,Metro,Kota,-5.1133,105.3067
+Kepulauan Bangka Belitung,Pangkal Pinang,Kota,-2.1316,106.1161
+Kepulauan Riau,Batam,Kota,1.0456,104.0305
+Kepulauan Riau,Tanjung Pinang,Kota,0.9186,104.4586
+DKI Jakarta,Jakarta Pusat,Kota Administrasi,-6.1862,106.8341
+DKI Jakarta,Jakarta Utara,Kota Administrasi,-6.1383,106.8630
+DKI Jakarta,Jakarta Barat,Kota Administrasi,-6.1670,106.7590
+DKI Jakarta,Jakarta Selatan,Kota Administrasi,-6.2615,106.8106
+DKI Jakarta,Jakarta Timur,Kota Administrasi,-6.2250,106.9004
+DKI Jakarta,Kepulauan Seribu,Kabupaten Administrasi,-5.6112,106.5782
+Jawa Barat,Bandung,Kota,-6.9175,107.6191
+Jawa Barat,Bekasi,Kota,-6.2383,106.9756
+Jawa Barat,Bogor,Kota,-6.5950,106.7887
+Jawa Barat,Cimahi,Kota,-6.8722,107.5425
+Jawa Barat,Cirebon,Kota,-6.7063,108.5571
+Jawa Barat,Depok,Kota,-6.4025,106.7942
+Jawa Barat,Sukabumi,Kota,-6.9271,106.9271
+Jawa Barat,Tasikmalaya,Kota,-7.3271,108.2208
+Jawa Barat,Banjar,Kota,-7.3706,108.5390
+Jawa Tengah,Semarang,Kota,-6.9667,110.4167
+Jawa Tengah,Magelang,Kota,-7.4797,110.2175
+Jawa Tengah,Pekalongan,Kota,-6.8886,109.6753
+Jawa Tengah,Salatiga,Kota,-7.3319,110.5083
+Jawa Tengah,Surakarta,Kota,-7.5755,110.8243
+Jawa Tengah,Tegal,Kota,-6.8694,109.1408
+DI Yogyakarta,Yogyakarta,Kota,-7.7956,110.3695
+Jawa Timur,Surabaya,Kota,-7.2575,112.7521
+Jawa Timur,Batu,Kota,-7.8667,112.5333
+Jawa Timur,Blitar,Kota,-8.0983,112.1681
+Jawa Timur,Kediri,Kota,-7.8161,112.0178
+Jawa Timur,Madiun,Kota,-7.6298,111.5239
+Jawa Timur,Malang,Kota,-7.9797,112.6304
+Jawa Timur,Mojokerto,Kota,-7.4664,112.4338
+Jawa Timur,Pasuruan,Kota,-7.6453,112.9075
+Jawa Timur,Probolinggo,Kota,-7.7543,113.2159
+Banten,Serang,Kota,-6.1203,106.1502
+Banten,Cilegon,Kota,-6.0025,106.0019
+Banten,Tangerang,Kota,-6.1781,106.6297
+Banten,Tangerang Selatan,Kota,-6.2876,106.7137
+Bali,Denpasar,Kota,-8.6705,115.2126
+Nusa Tenggara Barat,Mataram,Kota,-8.5833,116.1167
+Nusa Tenggara Barat,Bima,Kota,-8.4603,118.7270
+Nusa Tenggara Timur,Kupang,Kota,-10.1718,123.6075
+Kalimantan Barat,Pontianak,Kota,-0.0263,109.3425
+Kalimantan Barat,Singkawang,Kota,0.9063,108.9896
+Kalimantan Tengah,Palangka Raya,Kota,-2.2088,113.9213
+Kalimantan Selatan,Banjarmasin,Kota,-3.3186,114.5942
+Kalimantan Selatan,Banjarbaru,Kota,-3.4542,114.8378
+Kalimantan Timur,Samarinda,Kota,-0.5022,117.1536
+Kalimantan Timur,Balikpapan,Kota,-1.2379,116.8529
+Kalimantan Timur,Bontang,Kota,0.1333,117.5000
+Kalimantan Utara,Tarakan,Kota,3.3000,117.6333
+Sulawesi Utara,Manado,Kota,1.4748,124.8421
+Sulawesi Utara,Bitung,Kota,1.4404,125.1828
+Sulawesi Utara,Kotamobagu,Kota,0.7333,124.3167
+Sulawesi Utara,Tomohon,Kota,1.3253,124.8373
+Sulawesi Tengah,Palu,Kota,-0.8999,119.8707
+Sulawesi Selatan,Makassar,Kota,-5.1477,119.4327
+Sulawesi Selatan,Palopo,Kota,-2.9922,120.1986
+Sulawesi Selatan,Parepare,Kota,-4.0133,119.6289
+Sulawesi Tenggara,Kendari,Kota,-3.9450,122.5986
+Sulawesi Tenggara,Baubau,Kota,-5.4670,122.6333
+Gorontalo,Gorontalo,Kota,0.5435,123.0595
+Sulawesi Barat,Mamuju,Kota,-2.6738,118.8932
+Maluku,Ambon,Kota,-3.6954,128.1814
+Maluku,Tual,Kota,-5.6288,132.7524
+Maluku Utara,Ternate,Kota,0.7896,127.3645
+Maluku Utara,Tidore Kepulauan,Kota,0.6833,127.5500
+Papua Barat,Sorong,Kota,-0.8667,131.2500
+Papua,Jayapura,Kota,-2.5333,140.7167
+Papua Selatan,Merauke,Kota,-8.4667,140.4000
+Papua Tengah,Nabire,Kota,-3.3667,135.4833
+Papua Pegunungan,Jayawijaya,Kota,-3.8833,138.9167
+Papua Barat Daya,Maybrat,Kota,-1.2833,132.2833
